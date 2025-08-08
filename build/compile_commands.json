@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/tsu/CLionProjects/tsudump-c/build",
+  "command": "/usr/bin/clang   -g -O0 -Wall -Wextra -std=gnu2x -g -o CMakeFiles/tsudump_c.dir/main.c.o -c /Users/tsu/CLionProjects/tsudump-c/main.c",
+  "file": "/Users/tsu/CLionProjects/tsudump-c/main.c",
+  "output": "CMakeFiles/tsudump_c.dir/main.c.o"
+}
+]

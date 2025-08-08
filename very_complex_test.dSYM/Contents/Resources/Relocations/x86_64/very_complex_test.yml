@@ -1,0 +1,12 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     very_complex_test
+relocations:
+  - { offset: 0x26, size: 0x8, addend: 0x0, symName: _simple_function, symObjAddr: 0x0, symBinAddr: 0x1000005B0, symSize: 0x30 }
+  - { offset: 0x3F, size: 0x8, addend: 0x0, symName: _global_var, symObjAddr: 0x134, symBinAddr: 0x100002000, symSize: 0x0 }
+  - { offset: 0x5B, size: 0x8, addend: 0x0, symName: _global_point, symObjAddr: 0x138, symBinAddr: 0x100002004, symSize: 0x0 }
+  - { offset: 0xB2, size: 0x8, addend: 0x0, symName: _complex_function, symObjAddr: 0x30, symBinAddr: 0x1000005E0, symSize: 0x70 }
+  - { offset: 0xD7, size: 0x8, addend: 0x0, symName: _complex_function.call_count, symObjAddr: 0xA00, symBinAddr: 0x10000202C, symSize: 0x0 }
+  - { offset: 0x11F, size: 0x8, addend: 0x0, symName: _simple_function, symObjAddr: 0x0, symBinAddr: 0x1000005B0, symSize: 0x30 }
+  - { offset: 0x151, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0xA0, symBinAddr: 0x100000650, symSize: 0x92 }
+...

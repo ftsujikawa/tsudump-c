@@ -1,0 +1,10 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     complex_debug_test
+relocations:
+  - { offset: 0x26, size: 0x8, addend: 0x0, symName: _add, symObjAddr: 0x0, symBinAddr: 0x100000560, symSize: 0x20 }
+  - { offset: 0x3F, size: 0x8, addend: 0x0, symName: _global_var, symObjAddr: 0xA8, symBinAddr: 0x100002000, symSize: 0x0 }
+  - { offset: 0x83, size: 0x8, addend: 0x0, symName: _add, symObjAddr: 0x0, symBinAddr: 0x100000560, symSize: 0x20 }
+  - { offset: 0xB9, size: 0x8, addend: 0x0, symName: _print_point, symObjAddr: 0x20, symBinAddr: 0x100000580, symSize: 0x30 }
+  - { offset: 0xDD, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x50, symBinAddr: 0x1000005B0, symSize: 0x55 }
+...
